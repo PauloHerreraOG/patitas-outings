@@ -2,7 +2,7 @@
 
 **Prototipo interactivo de una app móvil para coordinar paseos de perros en Lima, Perú.**
 
-[**Abrir la demo**](https://pauloherreraog.github.io/patitas-outings/) · [Explorar ambos perfiles](https://pauloherreraog.github.io/patitas-outings/#pasos) · [Probar el seguimiento GPS](https://pauloherreraog.github.io/patitas-outings/#gps)
+[Abrir la demo](https://pauloherreraog.github.io/patitas-outings/) · [Explorar ambos perfiles](https://pauloherreraog.github.io/patitas-outings/#pasos) · [Probar el seguimiento GPS](https://pauloherreraog.github.io/patitas-outings/#gps)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-193B30?style=flat-square&logo=github&logoColor=white)
 
@@ -12,7 +12,7 @@ Fundé y gestioné un servicio de paseos de perros en Lima. De esa experiencia s
 
 El prototipo permite explorar esas decisiones desde ambos lados. Diego es el dueño de Milo y Camila es su paseadora. Cada perfil tiene 21 pantallas, con **42 pantallas interactivas en total**.
 
-> La demo funciona en el navegador con datos ficticios. Las reservas, los mensajes y el recorrido GPS son simulaciones. Al recargar la página se restablecen los datos de ejemplo.
+La demo funciona en el navegador con datos ficticios. Las reservas, los mensajes y el recorrido GPS son simulaciones. Al recargar la página se restablecen los datos de ejemplo.
 
 ## Prueba un cambio de horario
 
@@ -35,9 +35,16 @@ El prototipo permite explorar esas decisiones desde ambos lados. Diego es el due
 
 ## Desarrollo y ejecución local
 
-La landing reúne la estructura HTML, los estilos CSS, las interacciones en JavaScript y las imágenes en un único archivo. El código se gestiona con Git y la página se publica mediante GitHub Pages.
+La página utiliza HTML, CSS y JavaScript y se publica con GitHub Pages. Para probarla en tu equipo, elige **Code → Download ZIP**, extrae todo el contenido y abre [index.html](./index.html) en el navegador. Conserva las carpetas assets y js junto al HTML. No necesitas instalar dependencias.
 
-Para ejecutarla localmente, abre [index.html](./index.html) en GitHub, descarga el archivo con **Download raw file** y ábrelo en tu navegador. Puedes recorrer la demo sin conexión ni instalar dependencias.
+| Ruta | Qué contiene |
+| --- | --- |
+| [index.html](./index.html) | Estructura de la página y enlaces a estilos y scripts. |
+| [assets/](./assets/) | Fotografías, paleta de colores y estilos de la página, la comunidad y el recorrido interactivo. |
+| [js/main.js](./js/main.js) | Inicio de las interacciones de la demo. |
+| [js/client.js](./js/client.js) y [js/walker.js](./js/walker.js) | Pantallas de Diego y Camila. |
+| [js/tour.js](./js/tour.js) y [js/components.js](./js/components.js) | Navegación, estado compartido y elementos reutilizables. |
+| [js/gps.js](./js/gps.js), [js/community.js](./js/community.js) y [js/progress.js](./js/progress.js) | Seguimiento simulado, permisos de fotos y progreso del paseador. |
 
 ## Calidad de software (QA)
 
@@ -64,8 +71,6 @@ Para la aplicación móvil se contemplan React Native, Node.js, una API REST, un
 
 ## Autor
 
-**Paulo Herrera** · Fundador de Patitas Outings y estudiante de Ingeniería de Sistemas.
-
-Conceptualización y dirección del proyecto, con desarrollo asistido por inteligencia artificial.
+**Paulo Herrera** · Fundador de Patitas Outings y estudiante de Ingeniería de Sistemas. Conceptualización y dirección del proyecto, con desarrollo asistido por inteligencia artificial.
 
 © 2026 Paulo Herrera.
